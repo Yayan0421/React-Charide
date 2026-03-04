@@ -1,0 +1,224 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #f5f5f5;
+}
+.charide-landing-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e9f8ec 0%, #f0fff4 100%);
+}
+.charide-navbar {
+  width: 100%;
+  background: #0aa812;
+  box-shadow: 0 4px 16px rgba(10,168,18,0.12);
+  padding: 0;
+}
+.charide-navbar-content {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  height: 72px;
+}
+.charide-logo {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 1px;
+}
+.charide-nav-links {
+  display: flex;
+  gap: 36px;
+}
+.charide-nav-links a {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+  padding-bottom: 2px;
+}
+.charide-nav-links a:hover {
+  color: #c9f5d3;
+  border-bottom: 2px solid #c9f5d3;
+}
+.charide-driver-btn {
+  background: #ffc107;
+  color: #0b2e13;
+  padding: 10px 28px;
+  border-radius: 24px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(251,191,36,0.12);
+  transition: background 0.2s, transform 0.2s;
+}
+.charide-driver-btn:hover {
+  background: #ffb300;
+  transform: scale(1.05);
+}
+.charide-hero {
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  position: relative;
+  background: linear-gradient(135deg, #e9f8ec 0%, #f0fff4 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 600px;
+}
+.charide-hero-content {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 64px 32px;
+}
+.charide-hero-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 320px;
+}
+.charide-headline {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #232e47;
+  margin-bottom: 18px;
+  line-height: 1.15;
+}
+.charide-subheadline {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0aa812;
+  margin-bottom: 18px;
+}
+.charide-desc {
+  font-size: 1.1rem;
+  color: #145c2a;
+  margin-bottom: 36px;
+  line-height: 1.6;
+  max-width: 500px;
+}
+.charide-btn-group {
+  display: flex;
+  gap: 20px;
+}
+.charide-btn-primary, .charide-btn-outline {
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 16px;
+  text-decoration: none;
+  transition: all 0.2s;
+  display: inline-block;
+  border: 2px solid;
+  box-shadow: 0 6px 15px rgba(10,168,18,0.12);
+}
+.charide-btn-primary {
+  background: #0aa812;
+  color: #fff;
+  border-color: #0aa812;
+}
+.charide-btn-primary:hover {
+  background: #078c10;
+  border-color: #078c10;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(10,168,18,0.18);
+}
+.charide-btn-outline {
+  background: #fff;
+  color: #0aa812;
+  border-color: #0aa812;
+}
+.charide-btn-outline:hover {
+  background: #0aa812;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(10,168,18,0.18);
+}
+.charide-hero-right {
+  flex: 1;
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: center;
+}
+.charide-rider-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(10,168,18,0.10);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+  min-height: 140px;
+  max-width: 160px;
+  max-height: 160px;
+  border: 2px solid #0aa81222;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.charide-rider-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+.charide-rider-card:hover {
+  box-shadow: 0 8px 32px rgba(10,168,18,0.18);
+  transform: translateY(-4px) scale(1.04);
+}
+@media (max-width: 900px) {
+  .charide-hero-content {
+    flex-direction: column;
+    gap: 32px;
+    padding: 32px 12px;
+  }
+  .charide-hero-left, .charide-hero-right {
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+    align-items: center;
+  }
+  .charide-hero-right {
+    gap: 18px;
+  }
+}
+@media (max-width: 600px) {
+  .charide-navbar-content {
+    flex-direction: column;
+    height: auto;
+    gap: 12px;
+    padding: 0 12px;
+  }
+  .charide-hero-content {
+    padding: 18px 4px;
+  }
+  .charide-headline {
+    font-size: 2rem;
+  }
+  .charide-subheadline {
+    font-size: 1.2rem;
+  }
+  .charide-rider-card {
+    min-width: 90px;
+    min-height: 90px;
+    max-width: 100px;
+    max-height: 100px;
+    padding: 8px;
+  }
+  .charide-rider-card img {
+    width: 60px;
+    height: 60px;
+  }
+}
